@@ -3,7 +3,14 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test": "npx playwright test --project=chromium",
+    "test-api": "npx playwright test tests/perform-api-request.spec.ts --project=chromium",
+    "test:debug": "npx playwright test --debug --project=chromium",
+    "test:headless": "npx playwright test --project=chromium",
+    "test:report": "npx playwright show-report"
+
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
