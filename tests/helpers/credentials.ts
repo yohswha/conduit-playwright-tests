@@ -1,8 +1,8 @@
 export function getCredentials() {
-  const { CONDUIT_EMAIL: email, CONDUIT_PASSWORD: password } = process.env;
+  const { TEST_EMAIL: email, TEST_PASSWORD: password } = process.env;
 
   if (!email || !password) {
-    throw new Error('CONDUIT_EMAIL and CONDUIT_PASSWORD must be set');
+    throw new Error('TEST_EMAIL and TEST_PASSWORD must be set');
   }
 
   return { email, password };

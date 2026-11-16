@@ -9,13 +9,13 @@
     "test:debug": "npx playwright test --debug --project=chromium",
     "test:headless": "npx playwright test --project=chromium",
     "test:report": "npx playwright show-report"
-
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
+    "@faker-js/faker": "^10.6.0",
     "@playwright/test": "^1.64.1",
     "@types/node": "^26.6.6",
     "dotenv": "^18.0.9"
