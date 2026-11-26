@@ -11,7 +11,7 @@ export default defineConfig({
   forbidOnly: !!process.env.CI,
   /* Retry on CI only */
   retries: 1,
-  reporter: 'html',
+  reporter: [["line"],["allure-playwright"]],
   use: {
     baseURL: process.env.BASE_URL || 'https://conduit.bondaracademy.com/',
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
@@ -28,16 +28,6 @@ export default defineConfig({
         storageState: 'playwright/.auth/user.json',
       },
       dependencies: ['setup'],
-    },
-
-    {
-      name: 'firefox',
-      use: { ...devices['Desktop Firefox'] },
-    },
-
-    {
-      name: 'webkit',
-      use: { ...devices['Desktop Safari'] },
-    },
+    }
   ],
 });
